@@ -1,0 +1,23 @@
+
+.stApp {background: #f5f7fc;}
+.block-container {max-width: 1160px; padding-top: 2.5rem; padding-bottom: 3rem;}
+[data-testid="stSidebar"] {background: #fff; border-right: 1px solid #e3e7f0;}
+[data-testid="stSidebar"] [data-testid="stRadio"] label {padding: .45rem .65rem; border-radius: 10px;}
+[data-testid="stSidebar"] [data-testid="stRadio"] label:hover {background: #eef0ff;}
+.sf-brand {font-size: 1.45rem; font-weight: 800; color: #312e81; letter-spacing: -.04em;}
+.sf-kicker {font-size: .72rem; font-weight: 750; letter-spacing: .15em; text-transform: uppercase; color: #635bdb; margin-bottom: .5rem;}
+.sf-hero {background: linear-gradient(115deg,#25245d,#5145b8); color: white; padding: clamp(1.4rem,4vw,2.8rem); border-radius: 24px; margin-bottom: 1.4rem; box-shadow: 0 12px 30px #302b6b18;}
+.sf-hero h1 {color: white; font-size: clamp(1.8rem,4vw,2.8rem); line-height: 1.15; margin: .5rem 0; letter-spacing: -.04em; padding:0;}
+.sf-hero p {color:#e5e5ff; margin: .6rem 0 0; max-width: 680px;}
+.sf-hero .sf-kicker {color:#d1ceff;}
+.sf-pill {display:inline-block; border:1px solid #ffffff55; border-radius:30px; padding:.3rem .8rem; font-size:.75rem; margin-top:1rem;}
+[data-testid="stMetric"] {background:white; border:1px solid #e3e7f0; padding:1rem 1.2rem; border-radius:16px; box-shadow:0 4px 14px #18233d08;}
+[data-testid="stMetricValue"] {color:#312e81; font-weight:750;}
+[data-testid="stVerticalBlockBorderWrapper"] {border-radius:16px;}
+[data-testid="stExpander"], [data-testid="stForm"] {background:white; border-radius:14px; border-color:#e3e7f0;}
+.stButton button, .stDownloadButton button, .stFormSubmitButton button {border-radius:10px; font-weight:650; min-height:2.8rem;}
+.stButton button[kind="primary"], .stFormSubmitButton button[kind="primary"] {background:#635bdb; color:white; border-color:#635bdb;}
+.stButton button[kind="primary"]:hover {background:#4941b8; color:white;}
+[data-testid="stTextInput"] input {border-radius:10px;}
+.sf-footer {font-size:.78rem; color:#68748a; border-top:1px solid #e3e7f0; padding-top:1rem; margin-top:2rem;}
+@media(max-width:640px){.block-container{padding:1.5rem 1rem;} .sf-hero{border-radius:16px;}}
